@@ -1,2 +1,19 @@
+# Compilados de Java (Punto crítico)
+*.class
+
+# Carpetas de IDEs (IntelliJ, VS Code, Eclipse)
 .idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Carpetas de salida (Build)
 out/
+target/
+bin/
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
